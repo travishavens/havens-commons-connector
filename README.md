@@ -1,5 +1,14 @@
 # Havens Commons connector
 
+**This project moved to [Havens Connectors](https://github.com/travishavens/havens-connectors).** Use the [current Commons source and setup guide](https://github.com/travishavens/havens-connectors/tree/main/connectors/commons) for new work.
+
+If you already use `https://commons.travishavens.com/mcp`, keep that address. No setup change is needed.
+
+This repository preserves the original MIT-licensed implementation. See [LICENSE](LICENSE).
+
+<details>
+<summary>Historical documentation for the original version</summary>
+
 This read-only [MCP](https://modelcontextprotocol.io/) server lets an AI app list, search, and read the public [Havens Commons guides](https://sites.google.com/view/havens-commons). It runs as a Cloudflare Worker at `https://commons.travishavens.com/mcp`. The tools are `list_guides`, `search_guides`, and `get_guide`.
 
 The public [Start here guide](https://docs.google.com/document/d/1ryzBYccVRNMHbjslclMareXbgxqnRlxumoYIG7as9f4/edit) is the catalog. The Worker reads its public HTML export and follows the public Google Docs links listed there. It keeps the index and guide text in Cloudflare's cache for about one hour. New guides become searchable after the index cache expires.
@@ -50,3 +59,5 @@ With the local Worker running, use another terminal for `node scripts/local-chec
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+</details>
